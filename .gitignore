@@ -1,0 +1,20 @@
+# Entorno virtual
+venv/
+
+# Reportes de Allure
+reports/
+
+# Capturas de pantalla
+debug.log
+screenshots/
+
+# Archivos de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos de configuración de IDE
+.vscode/
+.idea/
+*.swp
